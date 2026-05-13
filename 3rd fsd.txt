@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+let student = {
+ name: "Rajesh",
+ grade: 80,
+ subjects: ["Physics","Chemistry","Maths"],
+
+ displayInfo(){
+  alert(this.name);
+  alert(this.grade);
+  alert(this.subjects);
+ }
+};
+
+student.displayInfo();
+
+student.passed = student.grade >= 50;
+
+alert("Passed = " + student.passed);
+
+for(let key in student){
+ alert(key + " : " + student[key]);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Array of Cities</title>
+</head>
+
+<body>
+
+<script>
+
+const cities = ["Bengaluru", "Mysuru", "Shimoga",
+"Chitradurga", "Tumakuru"];
+
+alert(cities);
+
+alert(cities.length);
+
+for (let i = 0; i < cities.length; i++) {
+ alert(cities[i]);
+}
+
+cities.push("Mangaluru");
+
+alert(cities);
+
+cities.splice(0, 1);
+
+alert(cities);
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+import './App.css';
+
+const issues = [
+ { id: 1, title: "Bug in Login", description: "Fix the login button issue", status: "Open" },
+
+ { id: 2, title: "Page not loading", description: "Investigate slow loading issue", status: "Closed" },
+
+ { id: 3, title: "Update UI", description: "Improve the dashboard UI", status: "Open" },
+];
+
+const IssueList = ({ issues }) => {
+ return (
+  <div>
+   <h2>Issue Tracker</h2>
+
+   <ul>
+    {issues.map((issue) => (
+     <li
+      key={issue.id}
+      style={{
+       backgroundColor: issue.status === "Open" ? "#ffeb3b" : "#c8e6c9",
+       margin: "10px",
+       padding: "10px",
+       listStyle: "none"
+      }}
+     >
+      <h3>{issue.title}</h3>
+      <p>{issue.description}</p>
+      <strong>Status: {issue.status}</strong>
+     </li>
+    ))}
+   </ul>
+  </div>
+ );
+};
+
+function App() {
+ return <IssueList issues={issues} />;
+}
+
+export default App;

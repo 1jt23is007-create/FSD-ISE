@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Handling</title>
+</head>
+
+<body>
+
+<script>
+
+function buttonClicked() {
+ console.log("Button clicked!");
+ alert("Button clicked!");
+}
+
+function changeBorder() {
+ document.getElementById("myPic").style.border = "3px solid red";
+}
+
+function removeBorder() {
+ document.getElementById("myPic").style.border = "none";
+}
+
+document.addEventListener("keydown", function(e) {
+ console.log("Key pressed " + e.key);
+ alert("Key " + e.key);
+});
+
+</script>
+
+<button onclick="buttonClicked()">Click Me</button>
+
+<br><br>
+
+<img id="myPic"
+ src="muke.JPG"
+ height="100px"
+ width="100px"
+ onmouseover="changeBorder()"
+ onmouseout="removeBorder()" />
+
+</body>
+</html>

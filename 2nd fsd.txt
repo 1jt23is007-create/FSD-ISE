@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+function isPalindrome(str){
+ return str == str.split("").reverse().join("");
+}
+
+let str = prompt("Enter a string");
+
+alert("Length = " + str.length);
+
+let word = str.substring(
+ str.indexOf("JavaScript"),
+ str.indexOf("JavaScript") + 10
+);
+
+alert("Extracted = " + word);
+
+alert("Replaced = " + str.replace("JavaScript","JS"));
+
+alert(isPalindrome(str) ? "Palindrome" : "Not Palindrome");
+</script>
+
+</body>
+</html>
